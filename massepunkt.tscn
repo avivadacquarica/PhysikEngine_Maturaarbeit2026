@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm40mk8i6gx5d"]
+
+[ext_resource type="Texture2D" uid="uid://sa38w08wibtb" path="res://schwarzer_ball.png" id="1_gut6o"]
+[ext_resource type="Script" path="res://massepunkt.gd" id="2_hdkf0"]
+
+[node name="SchwarzerBall" type="Sprite2D" groups=["massepunkt"]]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_gut6o")
+script = ExtResource("2_hdkf0")
+radius = 25.0
+masse = 1.0
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

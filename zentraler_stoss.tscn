@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://ds374bw7l0hqd"]
+
+[ext_resource type="PackedScene" uid="uid://cm40mk8i6gx5d" path="res://massepunkt.tscn" id="1_tijj8"]
+[ext_resource type="Texture2D" uid="uid://t3r4vr0k4wn7" path="res://roter_kreis.png" id="2_w0ovw"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="SchwarzerBall" parent="." instance=ExtResource("1_tijj8")]
+position = Vector2(139, 96)
+geschwindigkeit = 3.0
+
+[node name="SchwarzerBall2" parent="." instance=ExtResource("1_tijj8")]
+position = Vector2(397, 96)
+geschwindigkeit = 2.0
+Input_winkel = 180.0
+
+[node name="RoterKreis" type="Sprite2D" parent="SchwarzerBall2"]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_w0ovw")
